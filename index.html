@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovely Tamil Books for Children by Singapore Authors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Tamil:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf6ee;
+    --paper: #ffffff;
+    --ink: #2b2a28;
+    --muted: #7a7267;
+    --gold: #b8912f;
+    --teal: #1f5a5a;
+    --line: #e4dccb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Jost', system-ui, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  .tamil { font-family: 'Noto Sans Tamil', 'Jost', sans-serif; }
+  .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+  header {
+    text-align: center;
+    padding: 80px 24px 56px;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 400;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.1;
+    margin: 18px auto 14px;
+    max-width: 800px;
+    color: var(--teal);
+  }
+  .byline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 22px;
+    color: var(--muted);
+  }
+  .rule {
+    width: 64px; height: 1px; background: var(--gold);
+    margin: 28px auto 0;
+  }
+  .intro {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 56px 24px 0;
+    text-align: center;
+    font-size: 17px;
+    color: var(--muted);
+  }
+
+  main { max-width: 1120px; margin: 0 auto; padding: 56px 24px 40px; }
+  .section-title {
+    display: flex; align-items: baseline; gap: 16px;
+    margin: 64px 0 28px;
+  }
+  .section-title:first-child { margin-top: 0; }
+  .section-title h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: var(--teal);
+  }
+  .section-title .count {
+    font-size: 13px; letter-spacing: 0.15em; color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 36px 28px;
+  }
+  .book {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .25s ease, transform .25s ease;
+  }
+  .book:hover {
+    box-shadow: 0 14px 30px rgba(43, 42, 40, 0.09);
+    transform: translateY(-2px);
+  }
+  .cover {
+    background: #efe9dc;
+    aspect-ratio: 3 / 4;
+    display: flex; align-items: center; justify-content: center;
+    padding: 18px;
+    overflow: hidden;
+  }
+  .cover.wide { aspect-ratio: 4 / 3; }
+  .cover.square { aspect-ratio: 1 / 1; }
+  .cover img {
+    max-width: 100%; max-height: 100%;
+    object-fit: contain;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  }
+  .info { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .title-ta {
+    font-size: 19px; font-weight: 600; color: var(--ink); line-height: 1.5;
+  }
+  .title-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic; font-size: 18px; color: var(--teal);
+  }
+  .meta {
+    margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line);
+    font-size: 13px; color: var(--muted); letter-spacing: 0.02em;
+  }
+  .meta strong { font-weight: 500; color: var(--ink); }
+  .tag {
+    display: inline-block; margin-top: 4px;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .authors {
+    margin: 72px auto 0; max-width: 900px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px;
+    text-align: center;
+  }
+  .author {
+    padding: 28px 20px; border-top: 1px solid var(--gold);
+  }
+  .author h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600; font-size: 22px; color: var(--teal);
+  }
+  .author p { font-size: 14px; color: var(--muted); }
+
+  footer {
+    text-align: center; padding: 48px 24px 64px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; letter-spacing: 0.05em;
+  }
+  footer .serif { font-size: 18px; color: var(--teal); margin-bottom: 6px; display: block; }
+
+  @media print {
+    body { background: #fff; }
+    .book:hover { transform: none; box-shadow: none; }
+    .book { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">A Catalogue</div>
+  <h1>Lovely Tamil Books for Children</h1>
+  <div class="byline">by Singapore Authors</div>
+  <div class="rule"></div>
+</header>
+
+<div class="intro">
+  Storybooks, workbooks and activity books written in Tamil by authors based in Singapore,
+  for young readers learning the language at home and in school.
+</div>
+
+<main>
+
+  <section>
+    <div class="section-title">
+      <h2>Story Books</h2>
+      <span class="count">5 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/01_vidhigal_or_ramu_first.jpg" alt="பள்ளிக்குச் செல்லும் பாதையில்"></div>
+        <div class="info">
+          <div class="title-ta tamil">பள்ளிக்குச் செல்லும் பாதையில்...</div>
+          <div class="title-en">On the Way to School...</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Val Hemans</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/02_natchathira_maanavar.jpg" alt="நட்சத்திர மாணவர் விருது"></div>
+        <div class="info">
+          <div class="title-ta tamil">நட்சத்திர மாணவர் விருது</div>
+          <div class="title-en">The Star Student Award</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Val Hemans</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/03_en_sellappirani_nithi.jpg" alt="என் செல்லப்பிராணி நித்தி!"></div>
+        <div class="info">
+          <div class="title-ta tamil">என் செல்லப்பிராணி நித்தி!</div>
+          <div class="title-en">My Pet Nithi!</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Val Hemans</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/04_serndhu_vilayadalama.jpg" alt="சேர்ந்து விளையாடலாமா?"></div>
+        <div class="info">
+          <div class="title-ta tamil">சேர்ந்து விளையாடலாமா?</div>
+          <div class="title-en">Shall We Play Together?</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Val Hemans</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/05_vidhigalai_kadaipidipom.jpg" alt="விதிகளைக் கடைப்பிடிப்போம்!"></div>
+        <div class="info">
+          <div class="title-ta tamil">விதிகளைக் கடைப்பிடிப்போம்!</div>
+          <div class="title-en">Let Us Follow the Rules!</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Val Hemans</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Learning Workbooks</h2>
+      <span class="count">2 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/06_nammai_sutri_workbook_front.jpg" alt="நம்மைச் சுற்றி workbook"></div>
+        <div class="info">
+          <div class="title-ta tamil">நம்மைச் சுற்றி</div>
+          <div class="title-en">Around Us</div>
+          <div class="tag">ABCs of Tamil for Kids</div>
+          <div class="meta"><strong>Author:</strong> Aysha Iqbal</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/11_ithu_enna_ezhuthu.jpg" alt="இது என்ன எழுத்து?"></div>
+        <div class="info">
+          <div class="title-ta tamil">இது என்ன எழுத்து?</div>
+          <div class="title-en">Which Letter Is This?</div>
+          <div class="tag">Kindergarten 1 &amp; 2 · Letter &amp; Basic Words Recognition</div>
+          <div class="meta"><strong>Author:</strong> Aysha Iqbal<br>Identifies all 247 letters of the Tamil alphabet</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Ramu's Beautiful Garden</h2>
+      <span class="count">3 titles · ராமுவின் அழகிய தோட்டம்</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/17_thekkavil_ramu.jpg" alt="தேக்காவில் ராமு"></div>
+        <div class="info">
+          <div class="title-ta tamil">தேக்காவில் ராமு</div>
+          <div class="title-en">Ramu at Tekka</div>
+          <div class="meta"><strong>Author:</strong> Dr Iqbal</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/18_vaadiya_chedi.jpg" alt="வாடிய செடி"></div>
+        <div class="info">
+          <div class="title-ta tamil">வாடிய செடி</div>
+          <div class="title-en">The Wilted Plant</div>
+          <div class="meta"><strong>Author:</strong> Dr Iqbal</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/19_ramuvin_pirandhanal.jpg" alt="ராமுவின் பிறந்தநாள்"></div>
+        <div class="info">
+          <div class="title-ta tamil">ராமுவின் பிறந்தநாள்</div>
+          <div class="title-en">Ramu's Birthday</div>
+          <div class="meta"><strong>Author:</strong> Dr Iqbal</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Picture Book</h2>
+      <span class="count">1 title</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover square"><img src="images/20_cover_nisha_iqbal.jpg" alt="வாங்க! சிங்கப்பூரைச் சுற்றிப் பார்க்கலாம்!"></div>
+        <div class="info">
+          <div class="title-ta tamil">வாங்க! சிங்கப்பூரைச் சுற்றிப் பார்க்கலாம்!</div>
+          <div class="title-en">Come! Let's Explore Singapore, the Garden City!</div>
+          <div class="meta"><strong>Author:</strong> Nisa Iqbal</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Letter Story Books</h2>
+      <span class="count">6 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/21_aathiram_kollum_aa.jpg" alt="ஆத்திரம் கொள்ளும் ஆ"></div>
+        <div class="info">
+          <div class="title-ta tamil">ஆத்திரம் கொள்ளும் ஆ</div>
+          <div class="title-en">The Angry Aa</div>
+          <div class="meta"><strong>Author:</strong> Devi Vijayan<br><strong>Publisher:</strong> KriYAiD</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/22_isaikkum_i.jpg" alt="இசைக்கும் இ"></div>
+        <div class="info">
+          <div class="title-ta tamil">இசைக்கும் இ</div>
+          <div class="title-en">The Singing I</div>
+          <div class="meta"><strong>Writer:</strong> Keerthika Ravindran<br><strong>Concept:</strong> Devi Vijayan</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/23_eerkkum_ee.jpg" alt="ஈர்க்கும் ஈ"></div>
+        <div class="info">
+          <div class="title-ta tamil">ஈர்க்கும் ஈ</div>
+          <div class="title-en">The Attractive Ee</div>
+          <div class="meta"><strong>Author:</strong> Devi Vijayan<br><strong>Publisher:</strong> KriYAiD</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/24_oor_sutrum_oo.jpg" alt="ஊர் சுற்றும் ஊ"></div>
+        <div class="info">
+          <div class="title-ta tamil">ஊர் சுற்றும் ஊ</div>
+          <div class="title-en">The Town-Roaming Oo</div>
+          <div class="meta"><strong>Author:</strong> Devi Vijayan<br><strong>Publisher:</strong> KriYAiD</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/25_ezhuthaalan_ae.jpg" alt="எழுத்தாளன் ஏ"></div>
+        <div class="info">
+          <div class="title-ta tamil">எழுத்தாளன் ஏ</div>
+          <div class="title-en">The Writer Ae</div>
+          <div class="meta"><strong>Author:</strong> Devi Vijayan<br><strong>Publisher:</strong> KriYAiD</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/26_unarvugal_santhikkum_u.jpg" alt="உணர்வுகள் சந்திக்கும் உ"></div>
+        <div class="info">
+          <div class="title-ta tamil">உணர்வுகள் சந்திக்கும் உ</div>
+          <div class="title-en">Where Feelings Meet U</div>
+          <div class="meta"><strong>Writers:</strong> Devi Vijayan, Kunakeswari Muthukumaran<br><strong>Publisher:</strong> KriYAiD</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Early Readers</h2>
+      <span class="count">2 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/27_engae_intha_rosi.jpg" alt="எங்கே இந்த ரோசி?"></div>
+        <div class="info">
+          <div class="title-ta tamil">எங்கே இந்த ரோசி?</div>
+          <div class="title-en">Where is Rosie?</div>
+          <div class="meta"><strong>Tamil text:</strong> Devi Vijayan<br><strong>English translation:</strong> Shaaleni S</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/28_thottathil_oru_naal.jpg" alt="தோட்டத்தில் ஒரு நாள்"></div>
+        <div class="info">
+          <div class="title-ta tamil">தோட்டத்தில் ஒரு நாள்</div>
+          <div class="title-en">A Day in the Garden</div>
+          <div class="meta"><strong>Author:</strong> Devi Vijayan</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>More Story Books</h2>
+      <span class="count">6 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/29_paalmeesai.jpg" alt="பால்மீசை"></div>
+        <div class="info">
+          <div class="title-ta tamil">பால்மீசை</div>
+          <div class="title-en">Milk Moustache</div>
+          <div class="meta"><strong>Author:</strong> Priya Ganesan</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/30_maram_nadum_naal.jpg" alt="மரம் நடும் நாள்"></div>
+        <div class="info">
+          <div class="title-ta tamil">மரம் நடும் நாள்</div>
+          <div class="title-en">Tree Planting Day</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/31_enakku_pidittha_nagai.jpg" alt="எனக்குப் பிடித்த நகை"></div>
+        <div class="info">
+          <div class="title-ta tamil">எனக்குப் பிடித்த நகை</div>
+          <div class="title-en">My Favourite Jewellery</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/32_thirumbi_vandha_kuruvigal.jpg" alt="திரும்பி வந்த குருவிகள்"></div>
+        <div class="info">
+          <div class="title-ta tamil">திரும்பி வந்த குருவிகள்</div>
+          <div class="title-en">The Returning Sparrows</div>
+          <div class="meta"><strong>Author:</strong> Chitra Sekar<br><strong>Illustrator:</strong> Sandhya Pillai</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/33_avasarakara_muyal.jpg" alt="அவசரக்கார முயல்"></div>
+        <div class="info">
+          <div class="title-ta tamil">அவசரக்கார முயல்</div>
+          <div class="title-en">The Hasty Rabbit</div>
+          <div class="meta"><strong>Author:</strong> Priya Ganesan</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/34_yaasinga.jpg" alt="யாசிங்கா"></div>
+        <div class="info">
+          <div class="title-ta tamil">யாசிங்கா</div>
+          <div class="title-en">Yaasinga, A Story Song</div>
+          <div class="meta"><strong>Author:</strong> Priya Ganesan</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Books for Teenagers</h2>
+      <span class="count">5 titles</span>
+    </div>
+    <div class="grid">
+
+      <article class="book">
+        <div class="cover"><img src="images/35_siru_kattu_sunai.jpg" alt="சிறுகாட்டுச் சுனை"></div>
+        <div class="info">
+          <div class="title-ta tamil">சிறுகாட்டுச் சுனை</div>
+          <div class="title-en">The Little Forest Spring</div>
+          <div class="meta"><strong>Author:</strong> Azhakunila</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/36_millennial_avvai.jpg" alt="மில்லேனியல் அவ்வை"></div>
+        <div class="info">
+          <div class="title-ta tamil">மில்லேனியல் அவ்வை</div>
+          <div class="title-en">Millennial Avvai</div>
+          <div class="meta"><strong>Author:</strong> Azhakunila</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/37_aaranga_5_6.jpg" alt="ஆறஞ்சு 5…6…"></div>
+        <div class="info">
+          <div class="title-ta tamil">ஆறஞ்சு</div>
+          <div class="title-en">5… 6…</div>
+          <div class="meta"><strong>Author:</strong> Azhakunila</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover wide"><img src="images/39_aathichoodi.jpg" alt="பாரதியார் ஆத்திசூடி"></div>
+        <div class="info">
+          <div class="title-ta tamil">பாரதியார் ஆத்திசூடி</div>
+          <div class="title-en">Bharathiyar's Aathichoodi</div>
+          <div class="meta"><strong>Poet:</strong> Bharathiyar</div>
+        </div>
+      </article>
+
+      <article class="book">
+        <div class="cover"><img src="images/38_sang_kanchil.jpg" alt="சங் கன்ச்சில்"></div>
+        <div class="info">
+          <div class="title-ta tamil">சங் கன்ச்சில்</div>
+          <div class="title-en">Sang Kanchil</div>
+          <div class="meta"><strong>Author:</strong> Azhakunila</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="authors">
+    <div class="author">
+      <h3>Chitra Sekar</h3>
+      <p>Author of eight story books</p>
+    </div>
+    <div class="author">
+      <h3>Priya Ganesan</h3>
+      <p>Author of two story books</p>
+    </div>
+    <div class="author">
+      <h3>Azhakunila</h3>
+      <p>Author of four books for teenagers</p>
+    </div>
+    <div class="author">
+      <h3>Aysha Iqbal</h3>
+      <p>Founder of ABCs of Tamil for Kids</p>
+    </div>
+    <div class="author">
+      <h3>Dr Iqbal</h3>
+      <p>Author of the Ramu series</p>
+    </div>
+    <div class="author">
+      <h3>Nisa Iqbal</h3>
+      <p>Author of Singapore picture book</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <span class="serif">Lovely Tamil Books for Children</span>
+  Written by Singapore authors &middot; Tamil titles shown in Tamil script
+</footer>
+
+</body>
+</html>
